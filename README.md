@@ -13,6 +13,7 @@
 | [0046-permutations](https://github.com/Deepak969686/DSA-Practice/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/Deepak969686/DSA-Practice/tree/master/0047-permutations-ii) |
 | [0048-rotate-image](https://github.com/Deepak969686/DSA-Practice/tree/master/0048-rotate-image) |
+| [0049-group-anagrams](https://github.com/Deepak969686/DSA-Practice/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/Deepak969686/DSA-Practice/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/Deepak969686/DSA-Practice/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/Deepak969686/DSA-Practice/tree/master/0055-jump-game) |
@@ -272,6 +273,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Deepak969686/DSA-Practice/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0049-group-anagrams](https://github.com/Deepak969686/DSA-Practice/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/Deepak969686/DSA-Practice/tree/master/0073-set-matrix-zeroes) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Deepak969686/DSA-Practice/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0127-word-ladder](https://github.com/Deepak969686/DSA-Practice/tree/master/0127-word-ladder) |
@@ -546,6 +548,7 @@
 | [0015-3sum](https://github.com/Deepak969686/DSA-Practice/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/Deepak969686/DSA-Practice/tree/master/0018-4sum) |
 | [0047-permutations-ii](https://github.com/Deepak969686/DSA-Practice/tree/master/0047-permutations-ii) |
+| [0049-group-anagrams](https://github.com/Deepak969686/DSA-Practice/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/Deepak969686/DSA-Practice/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Deepak969686/DSA-Practice/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/Deepak969686/DSA-Practice/tree/master/0169-majority-element) |
@@ -743,6 +746,7 @@
 | [0020-valid-parentheses](https://github.com/Deepak969686/DSA-Practice/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/Deepak969686/DSA-Practice/tree/master/0022-generate-parentheses) |
 | [0044-wildcard-matching](https://github.com/Deepak969686/DSA-Practice/tree/master/0044-wildcard-matching) |
+| [0049-group-anagrams](https://github.com/Deepak969686/DSA-Practice/tree/master/0049-group-anagrams) |
 | [0072-edit-distance](https://github.com/Deepak969686/DSA-Practice/tree/master/0072-edit-distance) |
 | [0079-word-search](https://github.com/Deepak969686/DSA-Practice/tree/master/0079-word-search) |
 | [0091-decode-ways](https://github.com/Deepak969686/DSA-Practice/tree/master/0091-decode-ways) |
